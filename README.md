@@ -1,7 +1,15 @@
 # Resume — 郭健 (Guo Jian)
 
-**Senior Mobile & Cross-Platform Engineer (React Native · Android · HarmonyOS · AOSP)**  
-**高级移动端 / 跨平台开发工程师（React Native · Android · HarmonyOS · AOSP）**
+**Senior Mobile & Cross-Platform Engineer · Staff Frontend Engineer (React Native · React · HarmonyOS · Android · AOSP)**  
+**高级移动端 / 跨平台开发工程师 · 资深前端工程师（React Native · React · HarmonyOS · Android · AOSP）**
+
+---
+
+## Live Preview / 在线预览
+
+- **Auto-detect language**: https://www.janegwaww.com/resume/
+- **中文版（Chinese）**: https://www.janegwaww.com/resume/zh/
+- **English Version**: https://www.janegwaww.com/resume/en/
 
 ---
 
@@ -17,7 +25,8 @@
 │   └── resume.css       # Shared screen & @media print A4 stylesheet
 ├── zh/
 │   ├── index.html       # Chinese print-ready HTML (/zh/)
-│   └── resume.md        # Chinese Markdown source
+│   ├── resume.md        # Chinese Markdown source
+│   └── boss_zhipin.md   # Boss 直聘逐栏优化版（可直接复制粘贴）
 └── en/
     ├── index.html       # English print-ready HTML (/en/)
     └── resume.md        # English Markdown source
@@ -25,31 +34,20 @@
 
 ## Quick Links / 快速访问
 
-| Language | Markdown | Print-ready HTML | GitHub Pages Path |
+| Language | Markdown | Print-ready HTML | Special |
 | --- | --- | --- | --- |
-| 中文 | [zh/resume.md](./zh/resume.md) | [zh/index.html](./zh/index.html) | `/zh/` |
-| English | [en/resume.md](./en/resume.md) | [en/index.html](./en/index.html) | `/en/` |
-| Auto | — | [index.html](./index.html) | `/` |
+| 中文 | [zh/resume.md](./zh/resume.md) | [zh/index.html](./zh/index.html) | [zh/boss_zhipin.md](./zh/boss_zhipin.md) *(Boss 直聘复制版)* |
+| English | [en/resume.md](./en/resume.md) | [en/index.html](./en/index.html) | — |
+| Auto | — | [index.html](./index.html) | Auto-routes `/zh/` or `/en/` |
 
 ---
 
 ## Export to PDF / 导出 PDF
 
-1. Open `zh/index.html` or `en/index.html` in Chrome, Edge, or Safari (or visit the GitHub Pages URL).
+1. Open `zh/index.html` or `en/index.html` in Chrome, Edge, or Safari (or visit the live URL above).
 2. Click **打印 / 导出 PDF** (**Print / Export PDF**) in the top bar, or press `Cmd + P` / `Ctrl + P`.
 3. Recommended print settings:
    - **Destination**: Save as PDF
    - **Paper size**: A4
    - **Headers and footers**: Unchecked / 取消勾选
    - **Background graphics**: Checked / 勾选（保留技术标签配色）
-
----
-
-## GitHub Pages Deployment / 在线预览部署
-
-1. Push this repository to `main`.
-2. In **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`).
-3. Your live resume will be available at:
-   - `https://janegwaww.github.io/resume/` *(auto-detects browser language)*
-   - `https://janegwaww.github.io/resume/zh/` *(Chinese)*
-   - `https://janegwaww.github.io/resume/en/` *(English)*

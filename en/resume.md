@@ -30,7 +30,7 @@
 ## Work Experience
 
 ### TingHaiYun (庭海云) | Senior Mobile & Cross-Platform Engineer
-**Dec 2024 – Dec 2026** · Fuzhou, China
+**Dec 2024 – Dec 2026** · Wenzhou, China
 
 - Owned architecture, core engineering, and multi-platform release delivery across the company's mobile product suite: enterprise mobile ERP, embedded IM, Android MDM system app, and custom LineageOS ROM components.
 - Led React Native New Architecture evolution and expansion to **HarmonyOS NEXT** and **Web/PWA**, resolving native module compatibility, build toolchain, and store review compliance bottlenecks.

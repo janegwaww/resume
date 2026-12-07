@@ -1,0 +1,396 @@
+:root {
+  --ink: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --surface: #ffffff;
+  --page-bg: #f1f5f9;
+  --divider: #e2e8f0;
+  --tag-bg: #f8fafc;
+  --tag-border: #cbd5e1;
+  --radius: 6px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--page-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding-block: 2rem 3rem;
+  padding-inline: 1rem;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC",
+    "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei",
+    "Segoe UI", Roboto, sans-serif;
+  line-height: 1.52;
+  color: var(--ink);
+}
+
+/* Floating screen-only toolbar */
+.toolbar {
+  max-inline-size: 210mm;
+  margin-inline: auto;
+  margin-block-end: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: safe center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+}
+
+.toolbar-hint {
+  color: var(--ink-muted);
+  margin-inline-end: auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-block: 0.45rem;
+  padding-inline: 0.9rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--tag-border);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--tag-bg);
+  border-color: var(--ink-muted);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+  border-color: #1e40af;
+}
+
+/* A4 Paper Container */
+.sheet {
+  inline-size: 100%;
+  max-inline-size: 210mm;
+  min-block-size: 297mm;
+  margin-inline: auto;
+  padding-block: 13mm 14mm;
+  padding-inline: 15mm;
+  background: var(--surface);
+  border-radius: 4px;
+  box-shadow: 0 8px 28px rgb(15 23 42 / 0.08);
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+  margin: 0;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--tag-bg);
+  border: 1px solid var(--divider);
+  border-radius: 3px;
+  padding-block: 0.02em;
+  padding-inline: 0.3em;
+  color: var(--ink-secondary);
+}
+
+/* Header */
+.resume-header {
+  display: grid;
+  gap: 0.55rem;
+  padding-block-end: 0.95rem;
+  border-block-end: 2px solid var(--ink);
+  margin-block-end: 1.05rem;
+}
+
+.header-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 1rem;
+}
+
+.name {
+  font-size: 1.95rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.role-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.35rem 1.15rem;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.contact-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-inline-size: 0;
+}
+
+.contact-label {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.placeholder {
+  color: var(--ink-muted);
+  border-block-end: 1px dashed var(--tag-border);
+}
+
+/* Sections */
+.section {
+  margin-block-end: 1.05rem;
+}
+
+.section:last-child {
+  margin-block-end: 0;
+}
+
+.section-title {
+  font-size: 1.04rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  padding-block-end: 0.28rem;
+  border-block-end: 1px solid var(--divider);
+  margin-block-end: 0.6rem;
+  text-transform: uppercase;
+}
+
+/* Bullet lists */
+.bullet-list {
+  margin: 0;
+  padding-inline-start: 1.15rem;
+  display: grid;
+  gap: 0.32rem;
+}
+
+.bullet-list li {
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+.bullet-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.38rem 0.9rem;
+  font-size: 0.91rem;
+  align-items: baseline;
+}
+
+.skill-cat {
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.skill-val {
+  color: var(--ink-secondary);
+  min-inline-size: 0;
+}
+
+/* Experience & Project Entries */
+.entry {
+  margin-block-end: 0.9rem;
+}
+
+.entry:last-child {
+  margin-block-end: 0;
+}
+
+.entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.75rem;
+  margin-block-end: 0.25rem;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.entry-title {
+  font-size: 0.99rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.entry-sub {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.entry-meta {
+  margin-inline-start: auto;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.3rem;
+  margin-block: 0.28rem 0.45rem;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.tag {
+  font-size: 0.78rem;
+  line-height: 1.25;
+  padding-block: 0.12rem;
+  padding-inline: 0.45rem;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.compact-block {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 640px) {
+  .sheet {
+    padding-block: 1.5rem;
+    padding-inline: 1.2rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .skill-cat {
+    margin-block-start: 0.35rem;
+  }
+
+  .entry-meta {
+    margin-inline-start: 0;
+  }
+}
+
+/* Print / PDF Export Styling */
+@page {
+  size: A4;
+  margin: 11mm 13mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff;
+    padding: 0;
+    margin: 0;
+    font-size: 12.6px;
+    line-height: 1.44;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .sheet {
+    max-inline-size: none;
+    min-block-size: auto;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .section {
+    margin-block-end: 0.85rem;
+  }
+
+  .entry {
+    margin-block-end: 0.75rem;
+  }
+
+  .section-title,
+  .entry-head,
+  .tech-tags {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .bullet-list li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

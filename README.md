@@ -5,22 +5,37 @@
 
 ---
 
-## Files / 文件列表
+## Project Structure / 目录结构
 
-| File | Language | Format | Description |
+```text
+.
+├── .gitignore
+├── .nojekyll            # Disable Jekyll processing on GitHub Pages
+├── README.md
+├── index.html           # Auto-redirects to /zh/ or /en/ by browser language
+├── assets/
+│   └── resume.css       # Shared screen & @media print A4 stylesheet
+├── zh/
+│   ├── index.html       # Chinese print-ready HTML (/zh/)
+│   └── resume.md        # Chinese Markdown source
+└── en/
+    ├── index.html       # English print-ready HTML (/en/)
+    └── resume.md        # English Markdown source
+```
+
+## Quick Links / 快速访问
+
+| Language | Markdown | Print-ready HTML | GitHub Pages Path |
 | --- | --- | --- | --- |
-| [index.html](./index.html) | Auto | HTML Redirect | GitHub Pages entry point — auto-redirects to Chinese or English based on browser language |
-| [resume_zh.md](./resume_zh.md) | 中文 | Markdown | 中文简历源码（可直接在线阅读或用于 ATS / 文本投递） |
-| [resume_en.md](./resume_en.md) | English | Markdown | English resume source (readable directly on GitHub) |
-| [resume_zh.html](./resume_zh.html) | 中文 | Print-ready HTML | 中文 A4 排版网页版，支持一键打印 / 导出 PDF |
-| [resume_en.html](./resume_en.html) | English | Print-ready HTML | English A4 print-ready HTML version with PDF export |
-| [resume.css](./resume.css) | Shared | CSS | Shared screen & `@media print` A4 stylesheet |
+| 中文 | [zh/resume.md](./zh/resume.md) | [zh/index.html](./zh/index.html) | `/zh/` |
+| English | [en/resume.md](./en/resume.md) | [en/index.html](./en/index.html) | `/en/` |
+| Auto | — | [index.html](./index.html) | `/` |
 
 ---
 
 ## Export to PDF / 导出 PDF
 
-1. Open `resume_zh.html` or `resume_en.html` in Chrome, Edge, or Safari.
+1. Open `zh/index.html` or `en/index.html` in Chrome, Edge, or Safari (or visit the GitHub Pages URL).
 2. Click **打印 / 导出 PDF** (**Print / Export PDF**) in the top bar, or press `Cmd + P` / `Ctrl + P`.
 3. Recommended print settings:
    - **Destination**: Save as PDF
@@ -32,11 +47,9 @@
 
 ## GitHub Pages Deployment / 在线预览部署
 
-To host the HTML resume via GitHub Pages:
-
-1. Push this repository to `main` (`index.html` automatically routes visitors to `resume_zh.html` or `resume_en.html` based on browser language).
-2. In your repository **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`).
-3. Access the live pages at:
-   - `https://<username>.github.io/<repo>/` (auto-detect language)
-   - `https://<username>.github.io/<repo>/resume_zh.html`
-   - `https://<username>.github.io/<repo>/resume_en.html`
+1. Push this repository to `main`.
+2. In **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`).
+3. Your live resume will be available at:
+   - `https://janegwaww.github.io/resume/` *(auto-detects browser language)*
+   - `https://janegwaww.github.io/resume/zh/` *(Chinese)*
+   - `https://janegwaww.github.io/resume/en/` *(English)*

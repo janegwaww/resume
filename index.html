@@ -7,12 +7,14 @@
     <script>
       (function () {
         var lang = (navigator.language || "").toLowerCase();
-        var target = lang.startsWith("zh") ? "./resume_zh.html" : "./resume_en.html";
+        var isFile = window.location.protocol === "file:";
+        var suffix = isFile ? "/index.html" : "/";
+        var target = (lang.startsWith("zh") ? "./zh" : "./en") + suffix;
         window.location.replace(target);
       })();
     </script>
     <noscript>
-      <meta http-equiv="refresh" content="0; url=./resume_zh.html" />
+      <meta http-equiv="refresh" content="0; url=./zh/index.html" />
     </noscript>
     <style>
       body {
@@ -46,8 +48,8 @@
   <body>
     <p>Redirecting to resume… / 正在跳转至简历…</p>
     <div class="links">
-      <a href="./resume_zh.html">中文版简历</a>
-      <a href="./resume_en.html">English Resume</a>
+      <a href="./zh/index.html">中文版简历</a>
+      <a href="./en/index.html">English Resume</a>
     </div>
   </body>
 </html>

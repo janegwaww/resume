@@ -1,190 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Guo Jian - Senior Mobile &amp; Cross-Platform Engineer Resume</title>
-    <link rel="stylesheet" href="./resume.css" />
+    <title>郭健 (Guo Jian) — Resume</title>
+    <script>
+      (function () {
+        var lang = (navigator.language || "").toLowerCase();
+        var target = lang.startsWith("zh") ? "./resume_zh.html" : "./resume_en.html";
+        window.location.replace(target);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=./resume_zh.html" />
+    </noscript>
+    <style>
+      body {
+        margin: 0;
+        min-block-size: 100dvh;
+        display: grid;
+        place-content: center;
+        gap: 0.75rem;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+        text-align: center;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+      }
+      a {
+        padding: 0.5rem 1rem;
+        border-radius: 6px;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        color: #1d4ed8;
+        text-decoration: none;
+        font-weight: 500;
+      }
+    </style>
   </head>
   <body>
-    <nav class="toolbar" aria-label="Resume actions">
-      <span class="toolbar-hint">Tip: Click Print / Save PDF or press Cmd/Ctrl + P (disable headers &amp; footers for clean A4 output)</span>
-      <a class="btn" href="./resume_zh.html">中文版</a>
-      <button class="btn btn-primary" type="button" onclick="window.print()">Print / Export PDF</button>
-    </nav>
-
-    <main class="sheet">
-      <header class="resume-header">
-        <div class="header-top">
-          <h1 class="name">Guo Jian (郭健)</h1>
-          <span class="role-title">Senior Mobile &amp; Cross-Platform Engineer (React Native · Android · HarmonyOS · AOSP)</span>
-        </div>
-        <ul class="contact-list">
-          <li><span class="contact-label">Email:</span><a href="mailto:tiglapiles@gmail.com">tiglapiles@gmail.com</a></li>
-          <li><span class="contact-label">GitHub:</span><a href="https://github.com/janegwaww" target="_blank" rel="noopener">github.com/janegwaww</a></li>
-          <li><span class="contact-label">Phone:</span><a href="tel:13049393610">13049393610</a></li>
-          <li><span class="contact-label">Location:</span>Fuzhou, China</li>
-        </ul>
-      </header>
-
-      <section class="section compact-block">
-        <h2 class="section-title">Professional Summary</h2>
-        <ul class="bullet-list">
-          <li><strong>Full-Spectrum Mobile &amp; System Engineer</strong> with end-to-end ownership spanning cross-platform app architecture (<strong>React Native New Architecture, Android, iOS, HarmonyOS NEXT, Web/PWA</strong>) down to <strong>Android 15 System / AOSP / LineageOS 22.2 (Kotlin, C++ Native, Binder IPC, SELinux)</strong>.</li>
-          <li><strong>Proven Large-Scale Delivery</strong>: Core owner of production enterprise mobile ERP suite <code>TingHaiYunApp</code> (<strong>82K+ LOC TypeScript, 480+ screens, 2,200+ commits</strong>) and privileged Android MDM/Device Owner platform <code>TingHaiYunIntent</code> (<strong>19.6K+ LOC Kotlin, 1,100+ commits</strong>).</li>
-          <li><strong>4-Platform Unification &amp; Native Ecosystem Mastery</strong>: Shipped Android, iOS, <strong>HarmonyOS NEXT (RNOH with 32+ HAR native libraries)</strong>, and <strong>Web/PWA</strong> from a unified React Native codebase; experienced in patching third-party RN native modules and passing app store compliance reviews.</li>
-          <li><strong>Low-Level Android &amp; On-Device AI</strong>: Proficient in dual Gradle + AOSP Soong (<code>Android.bp</code>) build systems, ShadowHook runtime instrumentation, lock-free <code>mmap</code> async I/O, C++ Binder daemons, SELinux/MLS policies, and on-device AI/voice integration (ML Kit, Vosk ASR, Piper ONNX TTS).</li>
-        </ul>
-      </section>
-
-      <section class="section compact-block">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-cat">Cross-Platform &amp; Web</div>
-          <div class="skill-val">React Native 0.85 (New Architecture, Hermes), TypeScript, React 19, HarmonyOS NEXT (RNOH / ArkTS / BiSheng / HAR), React Native Web (Webpack 5, PWA), UniApp (Vue 3 / H5), Vue 3 &amp; Element Plus, Reanimated v4, Skia, React Navigation v7</div>
-
-          <div class="skill-cat">Android Native &amp; MDM</div>
-          <div class="skill-val">Kotlin, Java, Android 15 (API 35), DevicePolicyManager (Device Owner), Direct Boot (DE/CE Storage), WorkManager, Room, DataStore, EncryptedSharedPreferences (Tink), Retrofit / OkHttp, Tinder Scarlet WebSocket, PackageInstaller Session API, AMap SDK, Jetpack Compose, Hilt</div>
-
-          <div class="skill-cat">AOSP &amp; Native C++</div>
-          <div class="skill-val">LineageOS 22.2 / AOSP ROM Customization, Soong (<code>Android.bp</code>), C++17, ShadowHook, Lock-free <code>mmap</code> I/O, Android Binder IPC &amp; AIDL, SELinux (<code>sepolicy</code>, <code>mlstrustedsubject</code>), <code>init</code> scripts, Zygote Injection, Private OTA Updater</div>
-
-          <div class="skill-cat">Engineering &amp; Tooling</div>
-          <div class="skill-val">Semantic Versioning &amp; Multi-Branch Release Workflows, Android / iOS / HarmonyOS Signing &amp; Store Compliance, Gradle, CocoaPods, Linux / NixOS (Flakes), Mermaid Architecture &amp; Knowledge Transfer Documentation</div>
-        </div>
-      </section>
-
-      <section class="section compact-block">
-        <h2 class="section-title">Work Experience</h2>
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title">TingHaiYun (庭海云)</h3>
-            <span class="entry-sub">Senior Mobile &amp; Cross-Platform Engineer</span>
-            <span class="entry-meta">Dec 2024 – Dec 2026 · Fuzhou, China</span>
-          </div>
-          <ul class="bullet-list">
-            <li>Owned architecture, core development, and multi-platform release delivery across the company's mobile product suite: enterprise mobile ERP, embedded IM, Android MDM system app, and custom LineageOS ROM modules.</li>
-            <li>Led React Native New Architecture evolution and expansion to <strong>HarmonyOS NEXT</strong> and <strong>Web/PWA</strong>, resolving native module compatibility, build toolchain, and store review compliance issues.</li>
-            <li>Architected enterprise Android OS customizations on <strong>LineageOS 22.2 / AOSP</strong>, spanning dual Gradle + Soong builds, ROM-level Device Owner pre-provisioning, native C++ Binder/Hook services, and offline voice assistant integration.</li>
-            <li>Established cross-project Knowledge Transfer documentation (<code>HandoverDocument</code>) featuring Mermaid architecture/sequence diagrams, release playbooks, and technical debt/security audits.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section class="section">
-        <h2 class="section-title">Key Projects</h2>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title">1. TingHaiYun Enterprise Mobile ERP &amp; Collaborative Office App (TingHaiYunApp)</h3>
-            <span class="entry-sub">Core Mobile Owner · 2,220+ Commits</span>
-            <span class="entry-meta">Dec 2024 – Dec 2026</span>
-          </div>
-          <div class="tech-tags">
-            <span class="tag">React Native 0.85 (New Arch)</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">HarmonyOS NEXT (RNOH)</span>
-            <span class="tag">React Native Web</span>
-            <span class="tag">UniApp H5 IM</span>
-            <span class="tag">Vision Camera v4</span>
-            <span class="tag">ML Kit</span>
-            <span class="tag">Aliyun EMAS</span>
-          </div>
-          <ul class="bullet-list">
-            <li><strong>Scale &amp; Domain</strong>: Built and maintained <strong>13 enterprise ERP modules</strong> (CRM, Orders, Production, Inventory &amp; Procurement, Equipment, Finance, HR, Outsourcing, Analytics, Cloud Disk, Quotes/Contracts, QR Workflows, Attendance) plus embedded IM across <strong>777 TS/TSX files (82,700+ LOC)</strong>, <strong>480+ screens</strong>, and <strong>96 service modules</strong> with dual internal/external navigation trees.</li>
-            <li><strong>4-Platform Delivery (Android, iOS, HarmonyOS NEXT, Web/PWA)</strong>: Evolved React Native <code>^0.85.3</code> New Architecture and maintained patched native forks (e.g., <code>react-native-image-resizer</code> RN 0.85 CocoaPods fix); led <strong>HarmonyOS NEXT</strong> porting (<code>TingHaiYunAppHM</code>) via RNOH &amp; BiSheng compiler integrating <strong>32+ <code>@react-native-ohos/*</code> HAR native libraries</strong> and passing AppGallery compliance; delivered <strong>Web / PWA</strong> target via <code>react-native-web</code> + Webpack 5 with native camera/face-login isolation.</li>
-            <li><strong>Lifecycle-Scoped State &amp; Route-Level Auto-Abort</strong>: Architected layered React Context + <code>useReducer</code> providers that mount post-login and tear down cleanly on logout alongside RBAC permissions; built multi-tenant dynamic <code>baseURL</code> switching, Keychain storage, and <code>routeAbortManager</code> binding <code>AbortSignal</code> to React Navigation <code>route.key</code> to auto-cancel in-flight requests on screen exit.</li>
-            <li><strong>Embedded H5 IM &amp; Multi-Vendor Push</strong>: Hosted <code>im-uniapp-main</code> H5 submodule via local HTTP static server (<code>127.0.0.1:8866</code> + SPA <code>mod_rewrite</code>) with APK asset version-diff auto-extraction and mutex locks (<code>runExclusive</code>); integrated WebSocket messaging, remote kick-out, and Aliyun EMAS + 6 Android vendor push channels with cross-platform badge sync.</li>
-            <li><strong>On-Device Vision &amp; Dynamic i18n</strong>: Implemented Vision Camera v4 face-recognition login and global barcode/QR scanning; built on-device <strong>ML Kit</strong> real-time translation (<code>@react-native-ml-kit/translate-text</code>) backed by local translation caching.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title">2. Enterprise Android MDM &amp; Compliance Management System (TingHaiYunIntent)</h3>
-            <span class="entry-sub">Lead Android System App Engineer · 1,129+ Commits</span>
-            <span class="entry-meta">Jul 2025 – Dec 2026</span>
-          </div>
-          <div class="tech-tags">
-            <span class="tag">Kotlin</span>
-            <span class="tag">Android 15 (API 35)</span>
-            <span class="tag">Device Owner</span>
-            <span class="tag">Direct Boot</span>
-            <span class="tag">Tinder Scarlet</span>
-            <span class="tag">WorkManager</span>
-            <span class="tag">Room</span>
-            <span class="tag">AOSP Soong</span>
-          </div>
-          <ul class="bullet-list">
-            <li><strong>Scale</strong>: Privileged system app (<code>android.uid.system</code>) &amp; Device Owner on customized LineageOS / AOSP (Android 15 / API 35), comprising <strong>211 Kotlin/Java files (19,600+ LOC)</strong> and <strong>28 WorkManager <code>CoroutineWorker</code>s</strong>.</li>
-            <li><strong>Direct Boot &amp; Resilient Orchestration</strong>: Implemented <code>directBootAware</code> startup with strict DE/CE storage isolation (<code>EncryptedSharedPreferences</code> AES256-SIV/GCM with KeyStore fallback), post-unlock deferred WorkManager initialization, and 1-second staggered boot worker scheduling.</li>
-            <li><strong>Real-Time C2 &amp; Silent Device Control</strong>: Built a persistent foreground WebSocket service (<strong>Tinder Scarlet + OkHttp</strong>, 30s ping, linear backoff reconnect) dispatching <strong>14 command categories</strong>; wrapped <code>DevicePolicyManager</code> &amp; <code>PackageInstaller</code> Session API for app whitelisting/blacklisting, silent hide/uninstall, remote lock/reboot, and unattended APK OTA upgrades with domain-scoped auth header isolation.</li>
-            <li><strong>Dual-Channel VoIP Recording &amp; Resumable Chunked Upload</strong>: Engineered <code>VOICE_CALL</code> recording and <strong>dual-channel enterprise VoIP recording</strong> (interleaving RX/TX raw PCM into stereo 16kHz AAC/M4A); built bitmask-driven <code>MediaStore</code> <code>ContentObserver</code> pipelines with <strong>resumable chunked OSS uploads</strong> (<code>init</code>/<code>listParts</code>/<code>part</code>/<code>merge</code>) and scheduled AMap GPS tracking.</li>
-            <li><strong>Dual Gradle + Soong Build &amp; ROM Pre-Provisioning</strong>: Maintained Gradle and offline <code>Android.bp</code> builds (<code>java_genrule</code> generating <code>BuildConfig.kt</code>, <code>@Keep</code> R8 rules); authored <code>on post-fs-data</code> <code>init</code> scripts &amp; SELinux policies for zero-touch Device Owner pre-provisioning and dialer secret-code (<code>*#*#1234#*#*</code>) stealth launcher recovery.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h3 class="entry-title">3. AOSP / LineageOS 22.2 Custom ROM &amp; Native C++ System Modules (th_monitor)</h3>
-            <span class="entry-sub">AOSP &amp; Native C++ Engineer · 47+ Commits + 5 LineageOS Repos</span>
-            <span class="entry-meta">Dec 2025 – Nov 2026</span>
-          </div>
-          <div class="tech-tags">
-            <span class="tag">LineageOS 22.2</span>
-            <span class="tag">C++17</span>
-            <span class="tag">Soong (Android.bp)</span>
-            <span class="tag">ShadowHook</span>
-            <span class="tag">Lock-free mmap</span>
-            <span class="tag">Binder / AIDL</span>
-            <span class="tag">SELinux / MLS</span>
-          </div>
-          <ul class="bullet-list">
-            <li><strong>Runtime SQLite Hook Library (<code>libwechat_hook</code>)</strong>: Built a Zygote-injected C++ shared library using <strong>ShadowHook</strong> to instrument <strong>9 core SQLite/WCDB functions</strong> with lazy statement discovery, dynamic column mapping, and contact caching; engineered a <strong>lock-free 512 KB <code>mmap</code> async logger</strong> (atomic <code>fetch_add</code> reservation + 3s/75% background hourly flush) minimizing host I/O overhead.</li>
-            <li><strong>Privileged Native Binder Daemon (<code>wechat_reader</code>)</strong>: Implemented an <code>init</code>-managed C++ Binder daemon (<code>wechat_reader_service</code>) exposing <code>@hide</code> AIDL (<code>IWechatDataReader</code>) to <code>system_app</code> for <code>tinyxml2</code> XML parsing, read-only <code>ParcelFileDescriptor</code> IPC streaming, and <code>dumpsys</code> diagnostics.</li>
-            <li><strong>SELinux / MLS Policy &amp; Enterprise ROM Customization</strong>: Authored complete SEPolicy rules (<code>wechat_reader.te</code>, <code>file_contexts</code>, <code>service_contexts</code>, <code>th_monitor.te</code>) solving Android MLS isolation via <code>mlstrustedsubject</code> &amp; Linux Capabilities (<code>DAC_OVERRIDE</code> / <code>DAC_READ_SEARCH</code>); customized LineageOS <code>Updater</code> (private OTA server &amp; daily checks), <code>Settings</code> (Developer Options lockdown), and <code>vendor_lineage</code> branding.</li>
-          </ul>
-        </article>
-
-        <article class="entry compact-block">
-          <div class="entry-head">
-            <h3 class="entry-title">4. WorkAI On-Device Offline Voice Assistant &amp; AOSP Integration (dicio-android)</h3>
-            <span class="entry-sub">Android / AOSP Integration Engineer · 77+ Commits</span>
-            <span class="entry-meta">Oct 2026 – Nov 2026</span>
-          </div>
-          <div class="tech-tags">
-            <span class="tag">Kotlin</span>
-            <span class="tag">Jetpack Compose</span>
-            <span class="tag">Hilt</span>
-            <span class="tag">Protobuf / DataStore</span>
-            <span class="tag">Vosk ASR</span>
-            <span class="tag">Piper ONNX TTS</span>
-            <span class="tag">AOSP Soong</span>
-          </div>
-          <ul class="bullet-list">
-            <li>Rebranded and localized open-source offline voice assistant Dicio into <strong>WorkAI</strong> for Simplified Chinese voice workflows (voice dialing patterns &amp; wake-word localization), integrating <strong>Vosk</strong> offline ASR and <strong>Piper ONNX</strong> TTS (<code>zh_CN-xiao_ya-medium</code>).</li>
-            <li>Engineered full <strong>AOSP / LineageOS 22.2 Soong (<code>Android.bp</code>)</strong> build integration for a Jetpack Compose + Hilt + Protobuf + DataStore + JNI codebase, resolving host sentence-compiler prebuilts (<code>dicio-sentences-compiler</code> / <code>dicio-numbers</code>), native <code>.so</code> packaging, dependency version mismatches, and manifest merging.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section class="section compact-block">
-        <h2 class="section-title">Additional Projects &amp; Engineering Practices</h2>
-        <ul class="bullet-list">
-          <li><strong>MDM Web Console (<code>th-wk-ui</code>)</strong>: Contributed Vue 3 + Element Plus + TypeScript frontend enhancements for device metadata displays, floating action panels, and SIM management tables.</li>
-          <li><strong>Knowledge Transfer &amp; Governance (<code>HandoverDocument</code>)</strong>: Authored multi-project KT documentation with Mermaid architecture/sequence diagrams, signing/release checklists, and technical debt remediation guides.</li>
-          <li><strong>Linux / NixOS Infrastructure (<code>nixos-hyprland-emacs-config</code>)</strong>: Maintained declarative NixOS Flakes + Hyprland + Emacs developer workstation configuration on GitHub (125+ commits).</li>
-        </ul>
-      </section>
-
-      <section class="section compact-block">
-        <h2 class="section-title">Education</h2>
-        <div class="entry-head">
-          <h3 class="entry-title">Jimei University (集美大学)</h3>
-          <span class="entry-sub">Bachelor's Degree in Accounting Information Systems</span>
-          <span class="entry-meta">2008 – 2013</span>
-        </div>
-      </section>
-    </main>
+    <p>Redirecting to resume… / 正在跳转至简历…</p>
+    <div class="links">
+      <a href="./resume_zh.html">中文版简历</a>
+      <a href="./resume_en.html">English Resume</a>
+    </div>
   </body>
 </html>

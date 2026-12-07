@@ -9,6 +9,7 @@
 
 | File | Language | Format | Description |
 | --- | --- | --- | --- |
+| [index.html](./index.html) | Auto | HTML Redirect | GitHub Pages entry point — auto-redirects to Chinese or English based on browser language |
 | [resume_zh.md](./resume_zh.md) | 中文 | Markdown | 中文简历源码（可直接在线阅读或用于 ATS / 文本投递） |
 | [resume_en.md](./resume_en.md) | English | Markdown | English resume source (readable directly on GitHub) |
 | [resume_zh.html](./resume_zh.html) | 中文 | Print-ready HTML | 中文 A4 排版网页版，支持一键打印 / 导出 PDF |
@@ -33,9 +34,9 @@
 
 To host the HTML resume via GitHub Pages:
 
-1. Copy your preferred default version to `index.html` (e.g., `cp resume_zh.html index.html`) and push to `main`.
+1. Push this repository to `main` (`index.html` automatically routes visitors to `resume_zh.html` or `resume_en.html` based on browser language).
 2. In your repository **Settings → Pages**, set **Source** to **Deploy from a branch** (`main` / `/ (root)`).
 3. Access the live pages at:
-   - `https://<username>.github.io/<repo>/`
+   - `https://<username>.github.io/<repo>/` (auto-detect language)
    - `https://<username>.github.io/<repo>/resume_zh.html`
    - `https://<username>.github.io/<repo>/resume_en.html`

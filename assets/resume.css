@@ -317,6 +317,38 @@ code {
   page-break-inside: avoid;
 }
 
+.sub-heading {
+  margin-block: 0.42rem 0.22rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink);
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.prose {
+  margin-block: 0 0.38rem;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.ordered-list {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: 0.28rem;
+}
+
+.ordered-list li {
+  color: var(--ink-secondary);
+  font-size: 0.91rem;
+}
+
+.ordered-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 /* Responsive adjustments for smaller screens */
 @media (max-width: 640px) {
   .sheet {
@@ -384,12 +416,14 @@ code {
 
   .section-title,
   .entry-head,
-  .tech-tags {
+  .tech-tags,
+  .sub-heading {
     break-after: avoid;
     page-break-after: avoid;
   }
 
-  .bullet-list li {
+  .bullet-list li,
+  .ordered-list li {
     break-inside: avoid;
     page-break-inside: avoid;
   }

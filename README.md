@@ -9,6 +9,7 @@
 
 - **Auto-detect language**: https://www.janegwaww.com/resume/
 - **中文版（Chinese）**: https://www.janegwaww.com/resume/zh/
+- **Boss 直聘完整版（HTML）**: https://www.janegwaww.com/resume/zh/zhipin.html
 - **English Version**: https://www.janegwaww.com/resume/en/
 
 ---
@@ -25,6 +26,7 @@
 │   └── resume.css       # Shared screen & @media print A4 stylesheet
 ├── zh/
 │   ├── index.html       # Chinese print-ready HTML (/zh/)
+│   ├── zhipin.html      # Boss 直聘完整版可打印 HTML (/zh/zhipin.html)
 │   ├── resume.md        # Chinese Markdown source
 │   └── boss_zhipin.md   # Boss 直聘逐栏优化版（可直接复制粘贴）
 └── en/
@@ -36,7 +38,7 @@
 
 | Language | Markdown | Print-ready HTML | Special |
 | --- | --- | --- | --- |
-| 中文 | [zh/resume.md](./zh/resume.md) | [zh/index.html](./zh/index.html) | [zh/boss_zhipin.md](./zh/boss_zhipin.md) *(Boss 直聘复制版)* |
+| 中文 | [zh/resume.md](./zh/resume.md) | [zh/index.html](./zh/index.html) | [zh/zhipin.html](./zh/zhipin.html) *(Boss 直聘版)* |
 | English | [en/resume.md](./en/resume.md) | [en/index.html](./en/index.html) | — |
 | Auto | — | [index.html](./index.html) | Auto-routes `/zh/` or `/en/` |
 
